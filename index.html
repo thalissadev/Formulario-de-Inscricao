@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - Newsletter e Evento</title>
+    <link rel="stylesheet" href="asseds/css/style.css">
+</head>
+<body>
+    <main class="container-formulario">
+        <h1>Inscreva-se na Newsletter</h1>
+        <p class="descricao">Receba novidades, materiais praticos e avisos de proximos encontros direto no seu e-mail</p>
+
+        <form class="formulario-cadastro" action="#" method="post">
+            <div class="campo">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+            </div>
+            <div class="campo">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="Seuemail@exemplo.com" required>
+            </div>
+            <div class="campo">
+                <span class="rotulo-grupo">Preferencia de turno para eventos</span>
+                <div class="opcoes-linha">
+                    <label class="opcao-item" for="turno-manha">
+                        <input type="radio" id="turno-manha" name="turno" value="manha" checked>
+                        Manhã
+                    </label>
+                    <label class="opcao-item" for="turno-tarde">
+                        <input type="radio" id="turno-tarde" name="turno" value="tarde">
+                        Tarde
+                    </label>
+                    <label class="opcao-item" for="turno-noite">
+                        <input type="radio" id="turno-noite" name="turno" value="noite">
+                        Noite
+                    </label>
+                </div>
+            </div>
+            <div class="campo">
+                <label class="checkbox-item" for="termos">
+                    <input type="checkbox" id="termos" name="termos" required>
+                    <span>Concordo em receber comicaçoes e aceito os termos de participaçao.</span>
+                </label>
+            </div>
+            <button type="submit" class="btn-enviar">Confirmar inscriçao</button>
+        </form>
+    </main>
+    
+</body>
+</html>
